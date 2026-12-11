@@ -21,7 +21,6 @@
 ## Change log format
 For each material change record: date, file/section, previous decision, new decision, rationale, evidence, impact on other work packages, reviewer and approval status.
 
-
 ## 2026-12-12 — Phase 1A/1B preliminary work
 - Completed a preliminary scope and research-question audit; proposed a narrower central question focused on political representations from 1972–2026, with 1947–1971 as context and 1971 as the central event.
 - Recommended a hierarchy: (1) official/party representations, (2) institutional transmission through textbooks and commemoration, (3) public and intergenerational reception, and (4) exploratory consequence analysis.
@@ -38,7 +37,6 @@ For each material change record: date, file/section, previous decision, new deci
 3. Build a source-access inventory for NCTB textbook editions, gazettes, official speeches, party manifestos and commemorative records.
 4. Identify the exact textbook editions and official documents before coding narrative changes.
 5. Complete the independent devil's-advocate review before freezing the protocol.
-
 
 ## 2026-12-12 — Phase 1C preliminary archive mapping
 - Identified official NCTB current-year and archive textbook portal pages; exact historic editions still need to be acquired and verified.
@@ -57,7 +55,6 @@ For each material change record: date, file/section, previous decision, new deci
 - Archive mapping: discovery leads identified; access verification pending.
 - Devil's-advocate review: pending.
 
-
 ## 2026-12-12 — Phase 1D expanded literature discovery and critical review
 - Ran a second discovery round using English and Bangla search phrases for textbook politics, curriculum revision, public/generational memory, historiography, minority experiences and post-2024 memory reconstruction.
 - Added records for research on older adults' public/private memories (Islam and Haque, 2021); classroom teaching of 1971 narratives (Ara, Herman and Kagan, 2025; bibliographic details still require publisher verification); post-2024 national-memory reconstruction (Kar, 2026); Urdu-speaking/Bihari oral history and epistemic justice (Tayyebi, 2026); and a curriculum-politicisation working paper (Ahmed, 2025; SSRN preprint, not treated as peer-reviewed evidence).
@@ -75,7 +72,6 @@ For each material change record: date, file/section, previous decision, new deci
 5. Conduct a structured review of the 2026 literature and the post-2024 period before finalising the research-gap claim.
 6. Keep the national survey conditional until documentary findings and fieldwork feasibility define a measurable reception question.
 
-
 ## 2026-12-12 — Phase 1D2 BanglaJOL and NCTB catalogue discovery
 - Extended the search to BanglaJOL and NCTB's official catalogue. Located a 2026 *Social Science Review* article by Afroza Bulbul and Khadija Mitu analysing primary-school textbooks, including *Bangladesh and Global Studies* and cultural/national identity material. The paper is useful for local textbook-analysis methods and minority/diversity coding, but it is not a longitudinal study of 1971 political narratives.
 - The article identifies the textbooks it analysed as 2012 editions/reprints in 2021. This is a reminder that online publication year, textbook edition year and reprint year must be stored separately.
@@ -83,11 +79,9 @@ For each material change record: date, file/section, previous decision, new deci
 - Added the BanglaJOL article to the literature matrix and expanded the source-access map with exact catalogue landing-page leads.
 - No textbook PDF has yet been downloaded, hashed or content-coded in this phase. Catalogue presence is not evidence of complete archive coverage.
 
-
 ## 2026-12-12 — Phase 1D3 primary-corpus preparation
 - Created blank templates for exact textbook-edition acquisition and institutional-change tracking. This separates the documentary corpus from the literature bibliography and the historical claim ledger.
 - The NCTB catalogue offers year/grade landing pages, but no individual textbook PDF has yet been authenticated or content-coded. The next phase must begin by collecting exact files and their imprint metadata, not by coding search snippets or news reports.
-
 
 ## 2026-12-12 — Manuscript drafting begins
 - Created `manuscript/01_introduction_and_research_design.md`, the first working manuscript draft.
@@ -96,3 +90,13 @@ For each material change record: date, file/section, previous decision, new deci
 - The text explicitly distinguishes historical fact, interpretation, omission, misleading framing, appropriation, distortion and demonstrable falsification; intent and causality require separate evidence.
 - References are preliminary. Items with metadata needing further verification are separated. The manuscript is a research-design/introductory draft, not ready for journal submission.
 - Next drafting stage: complete a more focused literature review and theoretical framework, then build the primary-source chronology and corpus before writing empirical findings sections.
+
+## 2026-12-12 — Manuscript Chapter 2 and focused literature verification
+- Drafted `manuscript/02_literature_review_and_theoretical_framework.md`, a critical synthesis of 1971 historiography, collective memory, gendered testimony, marginalised and transnational memories, education/textbooks, intergenerational reception and the integrated theoretical framework.
+- The chapter explicitly avoids claiming that memory politics, post-2024 memory reconstruction, textbook research or generational memory are unexplored. It frames the potential contribution as a longitudinal, institutionally traceable and claim-level comparison, pending a fuller systematic search.
+- Verified Cynthia Farid's 2023 Cambridge University Press article, "Negotiating Nationhood: Constitutional Warfare, International Law, and the Birth of Bangladesh" (Law and History Review 41(2), DOI 10.1017/S073824802300007X); final page range still to confirm.
+- Rechecked publisher metadata for Aaliyah Tayyebi (published online 21 September 2026; Critical Pakistan Studies, First View, pp. 1–19) and Aniruddha Kar (Memory Studies open-access research article, first published 21 October 2026).
+- Identified contemporary textbook reporting as acquisition leads only. The Daily Sun's 2026 comparison describes changes in Class VII/IX textbook accounts, but all claims must be checked against original editions and NCTB records before inclusion as empirical evidence. The Daily Star's report on proposed 2027 revisions is similarly a lead, not primary evidence.
+- Added Farid (2023) to the literature matrix; updated the README to index Chapter 2.
+- Search remains incomplete: no systematic database export, full Bangla-language journal sweep, dissertation review, complete citation chaining or PRISMA-style screening has been completed. No textbook editions have yet been acquired and content-coded.
+- Next priority: build a dated administration/institution chronology and acquire exact NCTB textbook editions and source documents; do not draft empirical findings from media reports.
