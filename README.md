@@ -39,8 +39,10 @@ The question is a working recommendation pending project-owner approval. The nat
 - `PHASE_1_SYSTEMATIC_SEARCH_LOG.md` — search queries, screening and coverage limitations.
 - `PHASE_1_DEVILS_ADVOCATE_REVIEW.md` — independent challenge to scope, assumptions and methods.
 - `PHASE_1_LITERATURE_UPDATE.md` — newly identified literature and its implications.
+- `PHASE_2_ADMINISTRATION_AND_INSTITUTIONAL_CHRONOLOGY.md` — preliminary 1972–2026 chronology with confidence labels and primary-source acquisition queue.
 - `literature/literature-matrix.csv` — working bibliography.
 - `evidence/source-registry.csv` — source and archive leads.
+- `evidence/administration-chronology.csv` — structured event register distinguishing official-record dates from secondary-source leads.
 - `evidence/claim-ledger-template.csv` — blank claim-verification template.
 - `evidence/textbook-edition-inventory-template.csv` — edition-level NCTB acquisition and metadata template.
 - `evidence/institutional-change-ledger-template.csv` — dated register for curriculum, commemoration and institutional changes.
@@ -55,4 +57,4 @@ The question is a working recommendation pending project-owner approval. The nat
 7. Do not treat absence from an archive as proof of deliberate suppression.
 8. No automated agent independently approves historical conclusions.
 
-**Status:** Phase 1 discovery and audit are underway. The literature search has been expanded, but is not yet a completed systematic review. No claim-level historical verification, complete textbook comparison, archive visit, interview or survey is represented as completed.
+**Status:** Phase 1 literature discovery and audit are underway. The administration chronology is a preliminary source-led skeleton, not a completed analysis of memory change. Several 1970s/1980s dates still require primary legal and archival records. No complete textbook comparison, archive visit, interview or survey is represented as completed.
