@@ -30,3 +30,14 @@ How have political actors and institutions in Bangladesh constructed, transmitte
 7. No automated agent independently approves historical conclusions.
 
 **Status:** Initial research framework committed. Phase 1 is prepared but not yet executed. No historical claim is validated merely by appearing in this repository.
+
+## Phase 1 working files
+- PHASE_1_SCOPE_AUDIT.md — scope and research-question assessment.
+- PRELIMINARY_LITERATURE_MAP.md — initial literature synthesis; not a systematic review.
+- PHASE_1_SOURCE_ACCESS_MAP.md — archive and institutional source leads.
+- literature/literature-matrix.csv — preliminary bibliography.
+- evidence/source-registry.csv — initial source and archive leads.
+- evidence/source-registry-template.csv — blank registry template.
+- evidence/claim-ledger-template.csv — blank claim verification template.
+
+See RESEARCH_LOG.md for dated progress and unresolved tasks.
