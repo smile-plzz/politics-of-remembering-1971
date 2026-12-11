@@ -63,3 +63,19 @@ For each acquired item record: source ID; holding institution; collection/series
 - A 2025 article by Ara, Herman and Kagan, *"The Real History": Teaching the 1971 Liberation War in Bangladesh*, is reported in a secondary bibliographic record as a six-month field study of teachers' approaches to competing textbook narratives. The full publisher record and article must be verified before inclusion as a confirmed peer-reviewed source. This adds a classroom-practice workstream to the textbook comparison.
 - Kar (2026), *Reconfiguring the national memory*, reports that the 2025 textbook year incorporated the July 2024 uprising and discusses renamings, holidays and memorialisation initiatives in the early interim-government period. These are research leads only. Collect the exact 2025/2026 NCTB editions, gazette notices, government circulars, institutional orders and local authority records before coding.
 - The 2024–2026 period must be split by actual administrative transitions and dated institutional decisions, not treated as one homogeneous period. Build a dated event register with the issuing body, legal authority, implementation evidence and source locator for each change.
+
+
+## 11. NCTB catalogue coverage — more precise discovery
+The official NCTB homepage currently exposes separate textbook collections for academic years 2026, 2025 and 2024, and an archive menu listing 2023, 2022, 2021, 2020, 2019, 2018 and 2017. It also describes NCTB as the national institution responsible for curriculum development/revision and textbook development/printing/distribution. This establishes a useful catalogue route, but not that every grade, subject, stream or edition is present and downloadable.
+
+- NCTB homepage and catalogue navigation: https://nctb.gov.bd/
+- 2026 textbook list landing page: https://nctb.gov.bd/pages/static-pages/695b97ffc4774958d7b70329
+- 2025 Class VIII secondary textbook page: https://nctb.gov.bd/pages/static-pages/6922dd55933eb65569e148cc
+- 2025 Class VII secondary textbook page: https://nctb.gov.bd/pages/static-pages/6922deb9933eb65569e1cdfe
+- 2026 Class VI secondary textbook page: https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b
+- 2026 Dakhil Class VIII textbook page: https://nctb.gov.bd/pages/static-pages/695b9900c4774958d7b704c2
+
+**Important acquisition rule:** These are catalogue landing pages, not yet a downloaded and authenticated longitudinal sample. Open each grade/subject page, record each PDF's actual title/edition/imprint, download only the matched materials, preserve the source URL and hash, and note any unavailable or broken link. Do not assume that the year in a portal page equals the publication or revision date printed inside the textbook.
+
+## 12. BanglaJOL textbook-analysis lead
+Afroza Bulbul and Khadija Mitu (2026), "Teaching Culture through Textbooks: A Systematic Content Analysis of Primary School Materials", *Social Science Review (The Dhaka University Studies, Part-D)* 43(1), 175–192, DOI 10.3329/ssr.v43i1.92774. The full article is available through BanglaJOL. It analyses *Amar Bangla Boi* and *Bangladesh and Global Studies* for Classes IV and V; the article identifies the analysed books as 2012 editions/reprints in 2021. It includes material on national identity, the Liberation War, ethnic diversity and cultural transmission. It is a useful local-journal method/source lead, not a longitudinal study of competing 1971 narratives. Verify its claims and references independently.
