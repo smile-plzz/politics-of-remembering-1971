@@ -54,3 +54,32 @@ The gap is not established. The next search must locate dissertations, Bangla-la
 
 ## 5. Core references discovered
 Full details and access links are recorded in the literature matrix. Bibliographic metadata must be rechecked against the publisher or journal before final citation.
+
+
+## 6. Expanded discovery: generational memory, classroom practice and post-2024 memory
+
+### Generational memory is already empirically studied
+Islam and Haque (2021) studied 476 older Bangladeshi adults who had lived through the 1960s movement and 1971 war, eliciting private and public self-defining memories. This makes a blanket claim that generational memory has not been studied untenable. The remaining question is narrower: whether and how younger cohorts' historical understanding is formed through school, family, media and political transition, and how it compares with the eyewitness generation. The 2021 study is not a nationally representative survey of all age groups.
+
+### Textbooks are not the whole classroom
+Ara, Herman and Kagan's 2025 article, identified through a secondary bibliographic record, studies how educators teach competing narratives of 1971 and reports six months of fieldwork. It is directly relevant to the gap between curriculum text and classroom practice. Its full publisher record and text must be obtained before relying on detailed findings. This discovery means the project must not assume textbook content is transmitted unchanged to students.
+
+### Post-July-2024 memory reconstruction is now an established research topic
+Aniruddha Kar's 2026 *Memory Studies* article examines the interim administration's early attempts to reshape national memory after the July 2024 uprising, including state-led commemoration and the institutionalisation of new narratives. The article is explicitly bounded to the first three months of the interim administration. It is a critical interpretation, not a substitute for a dated corpus of government orders, textbook editions, institutional renamings, speeches and public responses. The present project must extend beyond the early transition and test both continuity and change through 2026.
+
+### Bihari/Urdu-speaking histories require direct inclusion
+Aaliyah Tayyebi's 2026 *Critical Pakistan Studies* article foregrounds Urdu-speaking community testimony, marginalisation and epistemic justice. It strengthens the case for ethical oral-history methods and for not treating state archives as the sole source of historical knowledge. Testimony should be analysed as situated evidence with provenance, context and consent, not as an automatically self-validating counter-narrative.
+
+### Curriculum politicisation claims require stronger source discipline
+Mustak Ahmed's 2025 SSRN paper is a relevant working-paper lead, but its peer-review status is not established in the record consulted. Its broad claims should be tested against exact textbook editions, curriculum documents, teacher interviews and independent scholarship. The paper must not be counted as peer-reviewed confirmation.
+
+## 7. Revised gap statement
+A defensible contribution is **not** that political memory, textbook revision, generational memory or post-2024 memory politics have never been studied. Existing research addresses each of these domains. The provisional contribution is a reproducible, claim-level and edition-specific longitudinal comparison across successive Bangladeshi administrations and politically significant parties from 1972 to 2026, linking (a) official and party narratives, (b) exact textbook and commemorative artefacts, and (c) independently measured reception where feasible. Whether this integrated gap is genuinely novel remains to be established through database searches, dissertation review and citation chaining.
+
+## 8. Critical cautions
+- A political change followed by a textbook revision does not, by itself, establish partisan intent or historical falsification.
+- Textbook content is not equivalent to what teachers teach or learners retain.
+- Public commemoration is not equivalent to public consensus.
+- The eyewitness generation is not homogeneous; age, geography, gender, class, language, religion and personal experience matter.
+- Counter-memory is not automatically more accurate than official memory. All claims require evidence.
+- A study of 2024–2026 must avoid treating the post-uprising government as a neutral corrective or assuming it merely repeats prior patterns; both are empirical questions.
