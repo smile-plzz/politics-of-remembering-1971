@@ -102,3 +102,11 @@ A plausible gap to test is the lack of a single, systematically documented, edit
 
 ## 10. Sources informing this preliminary audit
 See PRELIMINARY_LITERATURE_MAP.md and the literature matrix. This audit is provisional and should be revised after a systematic literature search and primary-source inventory.
+
+
+## 11. Phase 1D update — literature and design challenge
+The expanded discovery round identified direct research on older eyewitness-generation memories (Islam and Haque, 2021), classroom mediation of textbook narratives (Ara, Herman and Kagan, 2025; publisher metadata still to be verified), and early post-July-2024 memory reconstruction (Kar, 2026). It also identified a 2026 oral-history intervention on Urdu-speaking/Bihari experiences (Tayyebi, 2026). These studies narrow the novelty claim and require explicit classroom, cohort and post-2024 dimensions in the design.
+
+The project must not claim that generational memory, textbook politics or post-2024 memory reconstruction are unstudied. The provisional gap is the integrated longitudinal and claim-level comparison described in the revised literature map. It remains unproven.
+
+The independent challenge review is recorded in PHASE_1_DEVILS_ADVOCATE_REVIEW.md. The principal safeguards are: no presumption of falsification; no false equivalence; no use of textbooks as proxies for public belief; no automatic survey; no causal claims from textual change; and explicit treatment of source-access asymmetry.
