@@ -74,3 +74,11 @@ For each material change record: date, file/section, previous decision, new deci
 4. Construct an administration-by-institution chronology, separating government control, party statements, legal changes and textbook publication dates.
 5. Conduct a structured review of the 2026 literature and the post-2024 period before finalising the research-gap claim.
 6. Keep the national survey conditional until documentary findings and fieldwork feasibility define a measurable reception question.
+
+
+## 2026-12-12 — Phase 1D2 BanglaJOL and NCTB catalogue discovery
+- Extended the search to BanglaJOL and NCTB's official catalogue. Located a 2026 *Social Science Review* article by Afroza Bulbul and Khadija Mitu analysing primary-school textbooks, including *Bangladesh and Global Studies* and cultural/national identity material. The paper is useful for local textbook-analysis methods and minority/diversity coding, but it is not a longitudinal study of 1971 political narratives.
+- The article identifies the textbooks it analysed as 2012 editions/reprints in 2021. This is a reminder that online publication year, textbook edition year and reprint year must be stored separately.
+- NCTB's current portal navigation exposes 2024–2026 textbook collections and archives from 2017–2023. Grade-specific pages are discoverable, but exact downloadable files and edition/imprint details still need record-level verification.
+- Added the BanglaJOL article to the literature matrix and expanded the source-access map with exact catalogue landing-page leads.
+- No textbook PDF has yet been downloaded, hashed or content-coded in this phase. Catalogue presence is not evidence of complete archive coverage.
