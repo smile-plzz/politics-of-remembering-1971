@@ -40,6 +40,7 @@ The question is a working recommendation pending project-owner approval. The nat
 - `PHASE_1_DEVILS_ADVOCATE_REVIEW.md` — independent challenge to scope, assumptions and methods.
 - `PHASE_1_LITERATURE_UPDATE.md` — newly identified literature and its implications.
 - `PHASE_2_ADMINISTRATION_AND_INSTITUTIONAL_CHRONOLOGY.md` — preliminary 1972–2026 chronology with confidence labels and primary-source acquisition queue.
+- `PRIMARY_SOURCE_DOSSIER_CONSTITUTIONAL_MEMORY.md` — source analysis of the 1972 Constitution, Fifteenth Amendment and 2024–2026 judicial review.
 - `literature/literature-matrix.csv` — working bibliography.
 - `evidence/source-registry.csv` — source and archive leads.
 - `evidence/administration-chronology.csv` — structured event register distinguishing official-record dates from secondary-source leads.
