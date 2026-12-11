@@ -100,3 +100,13 @@ For each material change record: date, file/section, previous decision, new deci
 - Added Farid (2023) to the literature matrix; updated the README to index Chapter 2.
 - Search remains incomplete: no systematic database export, full Bangla-language journal sweep, dissertation review, complete citation chaining or PRISMA-style screening has been completed. No textbook editions have yet been acquired and content-coded.
 - Next priority: build a dated administration/institution chronology and acquire exact NCTB textbook editions and source documents; do not draft empirical findings from media reports.
+
+
+## 2026-12-12 — Phase 2A administration and constitutional chronology
+- Created `PHASE_2_ADMINISTRATION_AND_INSTITUTIONAL_CHRONOLOGY.md` and `evidence/administration-chronology.csv`.
+- Established a preliminary 1972–2026 chronology using the official Bangladesh Constitution, Jatiya Sangsad's tenure-of-parliaments table, Bangladesh Government Press Gazette indexes, Election Commission records and a secondary constitutional-amendment chronology.
+- Confirmed directly from official records: Constitution adopted 4 November 1972 and effective 16 December 1972; parliamentary terms including the Twelfth Parliament's dissolution on 6 August 2024 and Thirteenth Parliament's first sitting on 17 February 2026; interim-government appointment Gazette entries on 8 August 2024; cancellation of the 15 August 2024 general holiday in the Gazette index; and the 17 February 2026 appointment of Tarique Rahman as Prime Minister and dissolution of the interim advisory council.
+- Flagged the Fifteenth Amendment and current Article 150 schedules as especially important primary-source targets because the consolidated constitutional text expressly incorporates selected 1971 documents and identifies the amendment that substituted Article 150.
+- Important limitation: the chronology is a source-led skeleton, not an interpretation of political memory changes. Several 1970s/1980s dates remain secondary-source-only and are marked B; original Acts, proclamations, Gazettes, court records and parliamentary debates must be obtained.
+- No claim that a change in government automatically changed historical narratives; no textbook, party manifesto or speech corpus has yet been coded.
+- Next action: obtain and compare original constitutional texts/amendment Acts, then add dated official commemoration and NCTB edition records. Use primary instruments before writing a narrative of institutional change.
