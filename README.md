@@ -38,6 +38,8 @@ The question is a working recommendation pending project-owner approval. The nat
 - `literature/literature-matrix.csv` — working bibliography.
 - `evidence/source-registry.csv` — source and archive leads.
 - `evidence/claim-ledger-template.csv` — blank claim-verification template.
+- `evidence/textbook-edition-inventory-template.csv` — edition-level NCTB acquisition and metadata template.
+- `evidence/institutional-change-ledger-template.csv` — dated register for curriculum, commemoration and institutional changes.
 
 ## Integrity rules
 1. Apply the same evidentiary standards to every party and government.
