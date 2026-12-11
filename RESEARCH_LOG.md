@@ -87,3 +87,12 @@ For each material change record: date, file/section, previous decision, new deci
 ## 2026-12-12 — Phase 1D3 primary-corpus preparation
 - Created blank templates for exact textbook-edition acquisition and institutional-change tracking. This separates the documentary corpus from the literature bibliography and the historical claim ledger.
 - The NCTB catalogue offers year/grade landing pages, but no individual textbook PDF has yet been authenticated or content-coded. The next phase must begin by collecting exact files and their imprint metadata, not by coding search snippets or news reports.
+
+
+## 2026-12-12 — Manuscript drafting begins
+- Created `manuscript/01_introduction_and_research_design.md`, the first working manuscript draft.
+- Draft includes a provisional abstract, introduction, research problem and questions, objectives, scope/definitions, conceptual approach, research design, limitations, expected contribution and preliminary references.
+- The draft follows the narrowed 1972–2026 memory/institutional comparison, with 1947–1971 as contextual history. It does not claim completed empirical findings.
+- The text explicitly distinguishes historical fact, interpretation, omission, misleading framing, appropriation, distortion and demonstrable falsification; intent and causality require separate evidence.
+- References are preliminary. Items with metadata needing further verification are separated. The manuscript is a research-design/introductory draft, not ready for journal submission.
+- Next drafting stage: complete a more focused literature review and theoretical framework, then build the primary-source chronology and corpus before writing empirical findings sections.
