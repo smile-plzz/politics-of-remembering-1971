@@ -57,3 +57,9 @@
 
 ## 9. Source handling standard
 For each acquired item record: source ID; holding institution; collection/series; catalogue identifier; creator/donor; date; original language; physical/digital format; scan provenance; access date; copyright/consent conditions; completeness; transcription/translation status; and independent corroboration leads. Keep the original file unchanged and store working copies separately.
+
+
+## 10. New source lead: classroom transmission and post-2024 institutional change
+- A 2025 article by Ara, Herman and Kagan, *"The Real History": Teaching the 1971 Liberation War in Bangladesh*, is reported in a secondary bibliographic record as a six-month field study of teachers' approaches to competing textbook narratives. The full publisher record and article must be verified before inclusion as a confirmed peer-reviewed source. This adds a classroom-practice workstream to the textbook comparison.
+- Kar (2026), *Reconfiguring the national memory*, reports that the 2025 textbook year incorporated the July 2024 uprising and discusses renamings, holidays and memorialisation initiatives in the early interim-government period. These are research leads only. Collect the exact 2025/2026 NCTB editions, gazette notices, government circulars, institutional orders and local authority records before coding.
+- The 2024–2026 period must be split by actual administrative transitions and dated institutional decisions, not treated as one homogeneous period. Build a dated event register with the issuing body, legal authority, implementation evidence and source locator for each change.
