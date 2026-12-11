@@ -23,6 +23,9 @@ The question is a working recommendation pending project-owner approval. The nat
 3. **Secondary reception:** public and intergenerational understanding, only where independent evidence is available.
 4. **Exploratory consequences:** polarisation, trust, identity and accountability; no causal claims without appropriate design.
 
+## Manuscript
+- `manuscript/01_introduction_and_research_design.md` — first working draft covering abstract, introduction, research problem, questions, scope, conceptual approach, methods, limitations and expected contribution. This is not an empirical findings paper.
+
 ## Repository guide
 - `RESEARCH_CHARTER.md` — mandate, scope, questions and outputs.
 - `RESEARCH_PROTOCOL.md` — methods, evidence rules, coding and ethics.
