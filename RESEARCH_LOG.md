@@ -20,3 +20,21 @@
 
 ## Change log format
 For each material change record: date, file/section, previous decision, new decision, rationale, evidence, impact on other work packages, reviewer and approval status.
+
+
+## 2026-12-12 — Phase 1A/1B preliminary work
+- Completed a preliminary scope and research-question audit; proposed a narrower central question focused on political representations from 1972–2026, with 1947–1971 as context and 1971 as the central event.
+- Recommended a hierarchy: (1) official/party representations, (2) institutional transmission through textbooks and commemoration, (3) public and intergenerational reception, and (4) exploratory consequence analysis.
+- Clarified that "all governments and parties" is a common-standard accountability rule, while corpus inclusion and depth must be operationalised by national executive role, parliamentary/electoral significance or demonstrated influence.
+- Conducted initial discovery searches across academic publisher pages, university repositories, a research white paper and public reporting. This is not yet a systematic review; database coverage, Bangla-language scholarship and dissertation searching remain incomplete.
+- Added a preliminary literature map and a 14-item source matrix. Bibliographic details remain subject to final publisher/journal verification; one item is represented by a review record rather than the book's own publisher record.
+- Added claim-ledger and source-registry CSV templates.
+- Early literature confirms substantial prior work on memory politics, gendered memory, marginalised communities, curriculum/textbook narratives, justice and transnational histories. A possible contribution is a longitudinal, edition-specific and actor-comparative evidence dataset through 2026, but this gap remains provisional pending systematic review.
+- No interviews, survey, archive visit, textbook edition comparison or claim-level historical verification has yet been performed.
+
+## Phase 1A/1B next actions
+1. Project owner to review and approve/revise PHASE_1_SCOPE_AUDIT.md.
+2. Expand searches to BanglaJOL, university repositories, dissertations and Bangla-language sources; preserve exact queries and screening counts.
+3. Build a source-access inventory for NCTB textbook editions, gazettes, official speeches, party manifestos and commemorative records.
+4. Identify the exact textbook editions and official documents before coding narrative changes.
+5. Complete the independent devil's-advocate review before freezing the protocol.
