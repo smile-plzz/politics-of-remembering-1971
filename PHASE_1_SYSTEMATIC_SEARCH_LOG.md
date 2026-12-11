@@ -85,3 +85,7 @@ For each candidate record: capture exact citation, DOI/stable URL, publication t
 
 ## 6. Search-integrity statement
 This log documents a discovery round, not an exhaustive review. The literature matrix contains 20 records after this update, but the number is not a measure of all studies found or screened. The research-gap statement remains provisional until database-specific searches, citation chaining, dissertation searches and Bangla-language coverage are complete.
+
+
+## BanglaJOL-specific discovery note
+A targeted search restricted to BanglaJOL surfaced Bulbul and Mitu (2026), "Teaching Culture through Textbooks: A Systematic Content Analysis of Primary School Materials" (DOI 10.3329/ssr.v43i1.92774). This is a relevant local journal article on textbook content and cultural transmission, but it is not a longitudinal study of 1971 political narratives. BanglaJOL has not yet been searched systematically across all relevant journals/issues; this is one located lead, not comprehensive coverage.
