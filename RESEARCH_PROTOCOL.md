@@ -1,6 +1,6 @@
 # Research Protocol
 
-**Version:** 1.0 — initial operational protocol  
+**Version:** 1.1 — expanded operational protocol (Phase 1D)  
 **Coverage:** Bangladesh, 1947–2026; primary emphasis on 1971.
 
 ## 1. Design
