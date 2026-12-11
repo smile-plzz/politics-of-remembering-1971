@@ -38,3 +38,21 @@ For each material change record: date, file/section, previous decision, new deci
 3. Build a source-access inventory for NCTB textbook editions, gazettes, official speeches, party manifestos and commemorative records.
 4. Identify the exact textbook editions and official documents before coding narrative changes.
 5. Complete the independent devil's-advocate review before freezing the protocol.
+
+
+## 2026-12-12 — Phase 1C preliminary archive mapping
+- Identified official NCTB current-year and archive textbook portal pages; exact historic editions still need to be acquired and verified.
+- Identified Jatiya Sangsad Library holdings described as including East Pakistan Assembly debates, Constituent Assembly of Bangladesh debates (1972), and gazettes.
+- Identified Liberation War Museum collection descriptions for S. A. Jalal, Abdul Matin and A. M. A. Muhith collections, including digitised international press and US Congressional Records.
+- Identified Chittagong University Museum record series for Swadhin Bangla Betar materials, Mujibnagar bulletins, wartime press clippings, photographs, medical records and administrative correspondence.
+- Identified the 15-volume government-published Liberation War Documents series as a major source-finding lead; individual documents require provenance and editorial-selection review.
+- Identified a 2008 IISH oral-history finding aid describing interviews with eight independence fighters and 132 MiniDV interviews recorded by Tanvir Mokammel; current access, consent and custody remain to be verified.
+- Created PHASE_1_SOURCE_ACCESS_MAP.md and populated evidence/source-registry.csv with six initial institutional/source leads.
+- Deduplicated the preliminary literature matrix. It currently contains 14 unique initial references, not an exhaustive bibliography.
+- No physical archive consultation, original textbook download, interview access or document-level historical verification has yet occurred.
+
+## Phase 1 status at this update
+- Scope audit: preliminary draft completed; project-owner approval pending.
+- Literature discovery: initial search and map completed; systematic search still pending.
+- Archive mapping: discovery leads identified; access verification pending.
+- Devil's-advocate review: pending.
