@@ -82,3 +82,8 @@ For each material change record: date, file/section, previous decision, new deci
 - NCTB's current portal navigation exposes 2024–2026 textbook collections and archives from 2017–2023. Grade-specific pages are discoverable, but exact downloadable files and edition/imprint details still need record-level verification.
 - Added the BanglaJOL article to the literature matrix and expanded the source-access map with exact catalogue landing-page leads.
 - No textbook PDF has yet been downloaded, hashed or content-coded in this phase. Catalogue presence is not evidence of complete archive coverage.
+
+
+## 2026-12-12 — Phase 1D3 primary-corpus preparation
+- Created blank templates for exact textbook-edition acquisition and institutional-change tracking. This separates the documentary corpus from the literature bibliography and the historical claim ledger.
+- The NCTB catalogue offers year/grade landing pages, but no individual textbook PDF has yet been authenticated or content-coded. The next phase must begin by collecting exact files and their imprint metadata, not by coding search snippets or news reports.
