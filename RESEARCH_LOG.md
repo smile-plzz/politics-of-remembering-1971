@@ -56,3 +56,21 @@ For each material change record: date, file/section, previous decision, new deci
 - Literature discovery: initial search and map completed; systematic search still pending.
 - Archive mapping: discovery leads identified; access verification pending.
 - Devil's-advocate review: pending.
+
+
+## 2026-12-12 — Phase 1D expanded literature discovery and critical review
+- Ran a second discovery round using English and Bangla search phrases for textbook politics, curriculum revision, public/generational memory, historiography, minority experiences and post-2024 memory reconstruction.
+- Added records for research on older adults' public/private memories (Islam and Haque, 2021); classroom teaching of 1971 narratives (Ara, Herman and Kagan, 2025; bibliographic details still require publisher verification); post-2024 national-memory reconstruction (Kar, 2026); Urdu-speaking/Bihari oral history and epistemic justice (Tayyebi, 2026); and a curriculum-politicisation working paper (Ahmed, 2025; SSRN preprint, not treated as peer-reviewed evidence).
+- Identified a crucial scope update: scholarship published in 2026 already examines the immediate post-July-2024 reconfiguration of national memory. The proposed gap must therefore not claim an absence of research on the 2024 transition. The potential contribution is a systematic cross-administration comparison, verified primary-source corpus and longitudinal connection between official representations, edition-specific textbooks and reception.
+- Added a devil's-advocate review. It challenges the risk of treating political alternation as proof of manipulation, conflating omission with falsification, assuming textbook exposure determines belief, and allowing a 2024/2026 transition to dominate the full period.
+- Corrected README scope and research-question hierarchy to reflect the 1972–2026 memory period and conditional reception/survey design.
+- Search coverage remains discovery-stage: search-engine queries are logged, but database-specific exports, deduplication counts, abstract/full-text screening, citation chasing and Bangla-language repository searches are incomplete. No PRISMA-style completeness claim is made.
+- No original textbook edition was downloaded or compared in this work session; no claim-level historical conclusion was validated.
+
+## Phase 1D next actions
+1. Verify complete bibliographic records and obtain full texts for the newly identified studies, especially Ara et al. (2025).
+2. Search BanglaJOL, university repositories, national thesis catalogues and relevant Bangla-language journals using the query families in PHASE_1_SYSTEMATIC_SEARCH_LOG.md.
+3. Acquire exact NCTB editions for matched grades/subjects across selected administrations, beginning with the 2025/2026 editions and earlier comparable editions.
+4. Construct an administration-by-institution chronology, separating government control, party statements, legal changes and textbook publication dates.
+5. Conduct a structured review of the 2026 literature and the post-2024 period before finalising the research-gap claim.
+6. Keep the national survey conditional until documentary findings and fieldwork feasibility define a measurable reception question.
