@@ -100,3 +100,28 @@ Document inaccessible archives, digitisation gaps, biased collections, missing v
 
 ## 14. Publication
 Select a consistent citation style before drafting. Cite every material historical claim. Distinguish primary evidence from secondary interpretation. Publish methods, codebook and non-sensitive data where legally and ethically possible. Maintain a correction process and version history.
+
+
+## 15. Phase 1D operational clarifications
+### Separate the levels of analysis
+Maintain distinct datasets for (a) historical propositions and claim verification, (b) political narrative instances, (c) institutional artefacts such as textbook editions and commemorative orders, and (d) reception accounts. Do not use one dataset as a proxy for another.
+
+### Institutional change register
+For every textbook revision, memorial, public holiday, renaming or official commemorative practice, record:
+- date announced and date implemented;
+- issuing authority and legal/administrative instrument;
+- government/administration in office;
+- responsible institution and implementation evidence;
+- previous status and subsequent status;
+- stated rationale and contemporaneous debate;
+- primary document locator and independent corroboration;
+- whether the change affects historical facts, emphasis, symbolism or institutional practice.
+
+### Administration and actor opportunity matrix
+For each party/administration, record years in executive power, coalition/constitutional context, control or influence over relevant institutions, parliamentary position, media environment, legal constraints and documentary availability. This contextualises unequal opportunity without relaxing common standards.
+
+### Post-2024 period
+Do not treat 2024–2026 as one undifferentiated period. Divide it using verified dates of administrative transitions, elections, gazette notices, curriculum releases and institutional decisions. Kar (2026) is a recent secondary analysis of the early post-uprising memory process; it must be tested against primary records and extended with later evidence.
+
+### Reception and survey gate
+A survey is not authorised by this protocol as an automatic deliverable. It proceeds only if the documentary phase produces a clearly specified reception question, a feasible sampling frame, an ethics and safety plan, a tested instrument and a transparent budget. Otherwise, use bounded qualitative interviews or omit the reception component and state the limitation.
