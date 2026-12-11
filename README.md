@@ -24,7 +24,8 @@ The question is a working recommendation pending project-owner approval. The nat
 4. **Exploratory consequences:** polarisation, trust, identity and accountability; no causal claims without appropriate design.
 
 ## Manuscript
-- `manuscript/01_introduction_and_research_design.md` — first working draft covering abstract, introduction, research problem, questions, scope, conceptual approach, methods, limitations and expected contribution. This is not an empirical findings paper.
+- `manuscript/01_introduction_and_research_design.md` — first working draft covering abstract, introduction, research problem, questions, scope, conceptual approach, methods, limitations and expected contribution.
+- `manuscript/02_literature_review_and_theoretical_framework.md` — first working draft synthesising historiography, collective memory, gendered and marginalised memories, education, intergenerational reception and the integrated theoretical model. It is not an exhaustive systematic review.
 
 ## Repository guide
 - `RESEARCH_CHARTER.md` — mandate, scope, questions and outputs.
