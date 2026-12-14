@@ -4,6 +4,11 @@
 
 A Bangladesh-centred historical and political study of how the 1971 Liberation War has been represented, transmitted, contested and remembered through successive governments, parties and state-linked institutions.
 
+## Abstract
+
+This study develops a longitudinal framework for examining how the 1971 Liberation War has been represented in Bangladesh from 1972 to 2026. It asks how successive governments and politically significant parties have represented the war in official narratives and state-linked institutions, what has changed or persisted across political transitions, and how curricula, textbooks and commemoration have transmitted these accounts. The design combines historical source criticism, comparison of political and institutional documents, edition-specific textbook analysis and a conditional reception study. It separates factual error, omission, misleading framing, political appropriation and falsification from legitimate interpretation, and treats unequal power and institutional control as context. The current manuscript (chapters 1-2) sets out the problem, questions, theory and method; empirical findings are reserved for later stages of primary-source research.
+
+
 ## Research scope
 - **Historical context:** 1947–1971, limited to developments needed to explain the emergence of Bangladesh and claims made about 1971.
 - **Core event:** the 1971 Liberation War, treated in its Bengali, Pakistani, Indian, regional and international dimensions.
